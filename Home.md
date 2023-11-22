@@ -1,0 +1,1 @@
+Welcome to the wiki. Enjoy using `fastify-passkit-webservice` and if you have any issue, feel free to open an issue!
