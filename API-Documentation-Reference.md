@@ -43,6 +43,8 @@ In order to let you validate your own token, some plugins allow you to specify a
 
 A light validation is performed directly by the plugins by looking at the Authorization Schema for it to be `ApplePass`.
 
+___
+
 ### `Registration`
 
 **References**:
