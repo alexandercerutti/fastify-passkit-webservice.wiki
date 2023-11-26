@@ -153,13 +153,13 @@ export default listPlugin;
 
 - `onListRetrieve` (_mandatory_)
 
-This endpoint is called with two parameters and a query string: `previousLastUpdated`. This value is the value you sent in the previous `list` request (won't be provided, therefore, on the first request).
+This endpoint is called with two parameters and a query string: `passesUpdatedSince`. This value is the value you sent in the previous `list` request (won't be provided, therefore, on the first request).
 
 As the format is not enforced by Apple specifications, for Typescript `LastUpdatedFormat` is set to be `unknown` and can be specified in the plugin signature or casted when you use the function.
 
 ```ts
 onListRetrieve(deviceLibraryIdentifier: string, passTypeIdentifier: string, filters: {
-	previousLastUpdated?: LastUpdatedFormat
+	passesUpdatedSince?: LastUpdatedFormat
 }): PromiseLike<SerialNumbers | undefined>;
 ```
 
